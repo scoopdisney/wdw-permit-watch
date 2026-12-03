@@ -1,6 +1,6 @@
 {
   "resort": "wdw",
-  "run_at": "2026-12-02T15:39:11Z",
+  "run_at": "2026-12-03T18:14:26Z",
   "lookback_days": 180,
   "sources": {
     "sfwmd-erp": {
@@ -13,7 +13,7 @@
       "ok": true,
       "records": 12,
       "note": "12 board documents in window",
-      "seconds": 1
+      "seconds": 2
     }
   }
 }
