@@ -1,13 +1,12 @@
 {
   "resort": "wdw",
-  "run_at": "2026-12-19T01:21:12Z",
+  "run_at": "2026-12-19T10:05:28Z",
   "lookback_days": 180,
   "sources": {
     "sfwmd-erp": {
-      "ok": true,
-      "records": 3,
-      "note": "19 applications in the WDW box, 3 kept",
-      "seconds": 1
+      "ok": false,
+      "error": "fetch failed",
+      "seconds": 41
     },
     "cftod-docs": {
       "ok": true,
